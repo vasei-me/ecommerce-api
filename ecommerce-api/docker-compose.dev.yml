@@ -1,0 +1,22 @@
+# docker-compose.dev.yml
+version: "3.8"
+
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile.dev
+    volumes:
+      - ./src:/app/src
+      - ./dist:/app/dist
+      - ./nodemon.json:/app/nodemon.json
+      - ./tsconfig.json:/app/tsconfig.json
+    environment:
+      NODE_ENV: development
+      PORT: 8438
+      MONGODB_URI: mongodb://admin:password123@mongodb:27017/ecommerce?authSource=admin
+      JWT_SECRET: dev_jwt_secret_123
+      JWT_REFRESH_SECRET: dev_refresh_secret_123
+    command: npm run dev
+    stdin_open: true
+    tty: true
