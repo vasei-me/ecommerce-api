@@ -48,7 +48,7 @@ A modern, scalable, and fully-featured E-Commerce API built with **TypeScript, E
 1. **Clone the repository**
 
 ```bash
-git clone https://github.com/yourusername/ecommerce-api.git
+git clone https://github.com/vasei-me/ecommerce-api.git
 cd ecommerce-api
 ```
 
